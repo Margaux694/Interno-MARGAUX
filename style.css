@@ -1,5 +1,113 @@
 
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container-1200{
+    max-width: 1200px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.flex{
+    display: flex;
+    flex-wrap: wrap;
+}
 
 .fond-img{
-    background-image: url("asset/Banner.");
+    background-image: url("asset/assets/Banner.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    border-radius: 0 0 0 50px;
+}
+
+.align-center{
+    align-items: center; 
+}
+.space-between{
+    justify-content: space-between;
+}
+
+.justify-center{
+    justify-content: center;
+}
+
+.btn-black{
+    background-color: #000;
+    border-radius: 10px;
+    color: white;
+    padding: 10px 20px;
+    display: inline-block;
+}
+.mgt-20{
+    margin-top: 20px;
+}
+
+.mb{
+    margin-bottom: 16px;
+}
+
+.padding{
+    padding: 50px;
+}
+
+.w-15{
+    width: 15%;
+}
+
+.w-50{
+    width: 50px;
+}
+
+.w-48{
+    width: 48%;
+}
+
+.gap-16{
+    gap: 16px;
+}
+
+.gap-50{
+    gap: 50px;
+}
+
+.space-around{
+    justify-content: space-around;
+}
+
+a{
+    text-decoration: none;
+}
+
+.fond-beige{
+    background-color: #F4F0EC;
+}
+
+.border-radius{
+    border-radius: 15px;
+}
+
+
+.centrer{
+    text-align: center;
+}
+
+.white{
+    background-color: white;
+}
+
+.black{
+    background-color: black;
+}
+
+.text-color{
+    color: white;
+}
+
+.pad{
+    padding: 30px;
 }
